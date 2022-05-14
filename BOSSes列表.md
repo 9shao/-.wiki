@@ -1,5 +1,5 @@
 ### 困难模式前  
-> [暗夜骑士](https://github.com/9shao/-/wiki/_new#%E6%9A%97%E5%A4%9C%E9%AA%91%E5%A3%AB)  
+> [暗夜骑士](https://github.com/9shao/-/wiki/%E5%9B%B0%E9%9A%BE%E6%A8%A1%E5%BC%8F%E5%89%8D#%E6%9A%97%E5%A4%9C%E9%AA%91%E5%A3%AB)  
 > 红屠夫  
 > 罪孽海妖  
 ### 困难模式

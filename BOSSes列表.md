@@ -1,6 +1,6 @@
 ### 困难模式前  
 > [暗夜骑士](https://github.com/9shao/-/wiki/%E5%9B%B0%E9%9A%BE%E6%A8%A1%E5%BC%8F%E5%89%8D#%E6%9A%97%E5%A4%9C%E9%AA%91%E5%A3%AB)  
-> 红屠夫  
+> [红屠夫](https://github.com/9shao/-/wiki/%E5%9B%B0%E9%9A%BE%E6%A8%A1%E5%BC%8F%E5%89%8D/_edit#%E7%BA%A2%E5%B1%A0%E5%A4%AB)  
 > 罪孽海妖  
 ### 困难模式
 > 影子王  

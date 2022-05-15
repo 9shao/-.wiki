@@ -4,7 +4,7 @@
 > [红屠夫](https://github.com/9shao/-/wiki/%E5%9B%B0%E9%9A%BE%E6%A8%A1%E5%BC%8F%E5%89%8D#%E7%BA%A2%E5%B1%A0%E5%A4%AB)   
 > [罪孽海妖](https://github.com/9shao/-/wiki/%E5%9B%B0%E9%9A%BE%E6%A8%A1%E5%BC%8F%E5%89%8D#%E7%BD%AA%E5%AD%BD%E6%B5%B7%E5%A6%96)  
 ### 困难模式
-> 影子王  
+> [影子王](https://github.com/9shao/-/wiki/%E5%9B%B0%E9%9A%BE%E6%A8%A1%E5%BC%8F#%E5%BD%B1%E5%AD%90%E7%8E%8B)  
 > 火神  
 > 死亡掌控者  
 > 独眼巨人  

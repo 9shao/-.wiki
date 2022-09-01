@@ -8,7 +8,7 @@
 > [火神](https://github.com/9shao/-/wiki/%E5%9B%B0%E9%9A%BE%E6%A8%A1%E5%BC%8F#%E7%81%AB%E7%A5%9E)  
 > [死亡掌控者](https://github.com/9shao/-/wiki/%E5%9B%B0%E9%9A%BE%E6%A8%A1%E5%BC%8FBOSS/_edit#%E6%AD%BB%E4%BA%A1%E6%8E%8C%E6%8E%A7%E8%80%85)  
 ### 月球领主后  
-> 独眼巨人  
-> 四魂械  
+> [独眼巨人](https://github.com/9shao/-/wiki/%E6%9C%88%E7%90%83%E9%A2%86%E4%B8%BB%E5%90%8EBOSS#%E7%8B%AC%E7%9C%BC%E5%B7%A8%E4%BA%BA)  
+> [四魂械](https://github.com/9shao/-/wiki/%E6%9C%88%E7%90%83%E9%A2%86%E4%B8%BB%E5%90%8EBOSS#%E5%9B%9B%E9%AD%82%E6%A2%B0)  
 > 邪恶分型  
 > 混乱之主

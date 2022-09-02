@@ -1,6 +1,6 @@
 ## 困难模式前  
-1. 骑士徽章  
-2. 滴血小刀  
+1. [骑士徽章](https://github.com/9shao/-/wiki/%E9%AA%91%E5%A3%AB%E5%BE%BD%E7%AB%A0#%E9%AA%91%E5%A3%AB%E5%BE%BD%E7%AB%A0)  
+2. [滴血小刀](https://github.com/9shao/-/wiki/%E6%BB%B4%E8%A1%80%E5%B0%8F%E5%88%80#%E6%BB%B4%E8%A1%80%E5%B0%8F%E5%88%80)  
 3. 污秽水瓶  
 ## 困难模式  
 1. 纯黑物质  
